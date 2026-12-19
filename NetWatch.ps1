@@ -1,8 +1,8 @@
 <#
 NetWatch.ps1 - Logs connectivity once per second to pinpoint WHERE intermittent drops happen.
 
-  Hop tested          If it fails...
-  -----------------   ------------------------------------------------------
+  Hop tested          If it fails then:
+ 
   Wi-Fi link state    Laptop lost association (RF, interference, deauth, AP reboot)
   Default gateway     Router / Wi-Fi side problem (LAN)
   1.1.1.1 + 8.8.8.8   Gateway OK but internet gone -> modem / ISP (WAN)
